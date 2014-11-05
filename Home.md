@@ -26,8 +26,6 @@
     + **Turn the x in x(); and x(parameter); into an "entity name function js" like in function x();**
   * **Fix some markdown stuff**
   * jQuery support
-  * PHP
-    + Highlight <?php ?>
   * Ruby
     * jesseweed/seti-syntax#12
   * Use and test sample code of [highlight.js](https://github.com/isagalaev/highlight.js/tree/master/test/detect) - Idea from Atom One [light](https://github.com/atom/one-light-syntax) / [dark](https://github.com/atom/one-dark-syntax) syntax themes
