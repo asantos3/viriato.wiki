@@ -1,7 +1,4 @@
 # TODO
-  * CSS
-    + Not being detected correctly:
-      + **@namespace, @page**
 
   * Less
     + Not being detected correctly:
