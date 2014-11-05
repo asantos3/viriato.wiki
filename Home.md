@@ -6,10 +6,6 @@
       + **no-repeat of background-repeat**
       + **media queries**
 
-  * Scss
-    + Not being detected correctly:
-      + **@namespace**
-
   * Javascript
     + **Turn the x in x(); and x(parameter); into an "entity name function js" like in function x();**
   * **Fix some markdown stuff**
