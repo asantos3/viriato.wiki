@@ -4,7 +4,6 @@
     + Not being detected correctly:
       + **!important**
       + **url()**
-      + **src**
       + **background-style**
       + **center of background-position**
       + **no-repeat of background-repeat**
