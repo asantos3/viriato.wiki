@@ -6,11 +6,6 @@
       + **no-repeat of background-repeat**
       + **media queries**
 
-  * Sass
-    + Not being detected correctly:
-      + **rgba() and hsla()**
-      + **@media, @namespace, @page**
-
   * Scss
     + Not being detected correctly:
       + **@namespace**
