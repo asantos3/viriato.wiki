@@ -1,11 +1,5 @@
 # TODO
 
-  * Less
-    + Not being detected correctly:
-      + **center of background-position**
-      + **no-repeat of background-repeat**
-      + **media queries**
-
   * Javascript
     + **Turn the x in x(); and x(parameter); into an "entity name function js" like in function x();**
   * **Fix some markdown stuff**
