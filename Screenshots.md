@@ -1,3 +1,5 @@
+All of the examples have `font-weight: bold;` added on the .atom/styles.less file.
+
 #### Examples
 
 ##### Markdown
