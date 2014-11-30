@@ -9,7 +9,7 @@
   * Use and test sample code of [highlight.js](https://github.com/isagalaev/highlight.js/tree/master/test/detect) - Idea from Atom One [light](https://github.com/atom/one-light-syntax) / [dark](https://github.com/atom/one-dark-syntax) syntax themes
   * Add better highlight for search text
   * Add a blue color for the line number of the current line
-  * Add shadow DOM support ([ref](https://github.com/atom/atom-dark-syntax/commit/bce61e5ae289658e2d238b8e62a389ddf489b841)).
+  * jesseweed/seti-syntax#20
 
 
 Issues in bold need to be fixed in the regex of the language.
