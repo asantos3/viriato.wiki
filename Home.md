@@ -5,7 +5,7 @@
   * **Fix some markdown stuff**
   * jQuery support
   * Ruby
-    * Add support for every [type of variables](http://zetcode.com/lang/rubytutorial/variables/) when [language-ruby/issues/74](https://github.com/atom/language-ruby/issues/74) is fixed
+    * **Support for local variables refs [language-ruby/issues/74](https://github.com/atom/language-ruby/issues/74) is fixed**
 
 **Notes:**
 * Issues in bold need to be fixed in the regex of the language.
