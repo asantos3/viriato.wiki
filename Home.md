@@ -1,7 +1,7 @@
 # TODO
 
   * Javascript
-    + **Turn the x in x(); and x(parameter); into an "entity name function js" like in function x();**
+    + **Turn the x in x(); and x(parameter); into an "entity name function js" like in function x(); (refs [language-javascript/issues/37](https://github.com/atom/language-javascript/issues/37))**
   * **Fix some markdown stuff**
   * jQuery support
   * Ruby
