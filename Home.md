@@ -12,4 +12,4 @@ All encountered internal issues fixed.
   * Support for local variables (refs [language-ruby/issues/74](https://github.com/atom/language-ruby/issues/74) )
 
 **Notes:**
-* I'm using and testing sample code from [highlight.js](https://github.com/isagalaev/highlight.js/tree/master/test/detect), from Atom One specs [light](https://github.com/atom/one-light-syntax/tree/master/spec) / [dark](https://github.com/atom/one-dark-syntax/tree/master/spec) and other sources.
+* I'm using and testing sample code from [highlight.js](https://github.com/isagalaev/highlight.js/tree/master/test/detect), the Atom One specs [light](https://github.com/atom/one-light-syntax/tree/master/spec) / [dark](https://github.com/atom/one-dark-syntax/tree/master/spec) and other sources.
