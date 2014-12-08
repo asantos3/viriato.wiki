@@ -1,6 +1,6 @@
 ## TODO
 
-All encountered internal issues fixed.
+All encountered internal issues  werefixed.
 
 ## External issues
 
