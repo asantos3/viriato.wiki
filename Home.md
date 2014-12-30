@@ -1,6 +1,6 @@
 ## TODO
 
-All encountered internal issues  werefixed.
+* Adjust the backgrounds and the overall colors to work better with light themes. Maybe apply the same technique used on the [atom monokai](https://github.com/burntime/atom-monokai). 
 
 ## External issues
 
