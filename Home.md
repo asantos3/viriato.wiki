@@ -1,6 +1,7 @@
 ## TODO
 
-* Adjust the backgrounds and the overall colors to work better with light themes. Maybe apply the same technique used on the [atom monokai](https://github.com/burntime/atom-monokai). 
+* Adjust the backgrounds and the overall colors to work better with light themes. Maybe apply the same technique used on the [atom monokai](https://github.com/burntime/atom-monokai).
+* Ruby - Adding a color for .variable seemed to affect the | in ```Thread.new do |blockvar|```
 
 ## External issues
 
