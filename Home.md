@@ -1,7 +1,7 @@
 ## TODO
 
 * Add sample files for the types of files that were modified by viriato
-* Comment the changes of some type of files
+* Comment the changes made in some type of files
 
 
 **Notes:**
