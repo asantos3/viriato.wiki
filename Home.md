@@ -1,6 +1,7 @@
 ## TODO
 
-Nothing planned.
+* Add sample files for the types of files that were modified by viriato
+* Comment the changes of some type of files
 
 
 **Notes:**
