@@ -1,5 +1,6 @@
 ## TODO
 
+* Fix problems with active tab in One Light/Dark Themes
 * Add sample files for the types of files that were modified by viriato
 * Comment the changes made in some type of files
 
